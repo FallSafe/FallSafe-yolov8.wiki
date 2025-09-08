@@ -8,8 +8,9 @@
    ```bash
    python ./TestFiles/File-Upload-Detection.py
    ```
-
+##
 2. **Real-Time Classification via Camera**
    ```bash
    python ./Real-Time-Detection.py
    ```
+##
